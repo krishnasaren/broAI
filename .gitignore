@@ -1,0 +1,79 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Model checkpoints / AI training outputs
+checkpoints/
+runs/
+outputs/
+wandb/
+mlruns/
+
+# Hugging Face cache
+.cache/
+huggingface/
+hf_cache/
+
+# Dataset files (optional)
+datasets/
+data/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Compiled binaries
+*.dll
+*.exe
+*.o
+*.obj
+
+# Temporary files
+tmp/
+temp/
+
+checkpoints
+checkpoints/
+
+logs

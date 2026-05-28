@@ -1,0 +1,8 @@
+{
+  "tokenizer_class": "BPETokenizer",
+  "vocab_size": 6690,
+  "bos_token": "<bos>",
+  "eos_token": "<eos>",
+  "unk_token": "<unk>",
+  "pad_token": "<pad>"
+}

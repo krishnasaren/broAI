@@ -1,0 +1,44 @@
+# ================================================================================
+#  AI SYSTEM — Python Dependencies (requirements.txt)
+#  Install: pip install -r requirements.txt
+# ================================================================================
+
+# ── Core Deep Learning ──────────────────────────────────────────────────────
+# Install PyTorch separately (see README for GPU/CPU options):
+# GPU:  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# CPU:  pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+# Apple Silicon: pip install torch torchvision torchaudio
+
+# ── Web Server ───────────────────────────────────────────────────────────────
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.4.2
+python-multipart==0.0.6
+httpx==0.25.1
+
+# ── Tokenization ─────────────────────────────────────────────────────────────
+regex==2023.10.3
+sentencepiece==0.1.99
+
+# ── Training Utilities ───────────────────────────────────────────────────────
+tqdm==4.66.1
+numpy>=1.24.0
+
+# ── CLI & Formatting ─────────────────────────────────────────────────────────
+rich==13.6.0
+
+# ── Optional: Better logging & monitoring ────────────────────────────────────
+# wandb==0.16.0       # Uncomment for Weights & Biases experiment tracking
+# tensorboard         # Uncomment for TensorBoard
+
+# ── Optional: Flash Attention (GPU only, significant speedup) ─────────────────
+# flash-attn          # pip install flash-attn --no-build-isolation
+
+# ── Optional: Quantization (run large models on CPU/small GPU) ────────────────
+# bitsandbytes        # 4-bit / 8-bit quantization
+
+# ── Optional: HuggingFace ecosystem compatibility ─────────────────────────────
+# transformers>=4.35  # For loading HF tokenizers
+# datasets            # For loading HF datasets
+# accelerate          # Multi-GPU / DeepSpeed
+datasets
